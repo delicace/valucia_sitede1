@@ -1,5 +1,7 @@
 [build]
   base = "/"
+  command = "npm run build"
+  publish = "dist"
 
   [build.environment]
     YARN_FLAGS = "--frozen-lockfile"
